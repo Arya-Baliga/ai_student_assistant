@@ -2,7 +2,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 Future<FirebaseApp>initializeFirebase () => Firebase.initializeApp(
   options: kIsWeb ? const FirebaseOptions(
-      apiKey: "AIzaSyBcdJoYLODXtKmjhtlp7kbJezESyfGobjk",
+      apiKey: "api-key",
       authDomain: "ai-student-assistant-1079b.firebaseapp.com",
       projectId: "ai-student-assistant-1079b",
       storageBucket: "ai-student-assistant-1079b.firebasestorage.app",
